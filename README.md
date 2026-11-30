@@ -10,11 +10,12 @@
 
 ### 🧑‍💻 About me
 
-- 💼 Data Management Intern, R&D team at **Forus Health** (from Nov 2026), curating retinal fundus data
+- 💼 Data Management Intern, R&D team at **Forus Health** (since Nov 2026), curating retinal fundus data collected from three clinical centres in Hyderabad
 - 🎓 M.Tech in Ophthalmic Engineering, **IIT Hyderabad** (CGPA 9.18); B.E. in Civil Engineering, Bangalore Institute of Technology
 - 🩺 I build AI for eye care: retinal image analysis, OCT segmentation, and clean, leak-free medical datasets
 - 🤖 I also build LLM applications: RAG systems, multi-agent workflows, and tools for job seekers
 - 🔬 M.Tech thesis: finite element analysis of suture misalignment in penetrating keratoplasty (Abaqus, Python)
+- 🌱 Currently learning: probability and statistics for ML, and MLOps
 - 📍 Based in **Hyderabad**; open to AI/ML roles anywhere in India or remote
 
 ---
@@ -95,4 +96,4 @@
 
 ---
 
-<p align="center">📫 Open to AI/ML and medical imaging roles. Let's connect on <a href="https://linkedin.com/in/anurag-yadav-ai">LinkedIn</a>.</p>
+<p align="center">📫 Open to AI/ML, medical imaging and ocular biomechanics research roles. Let's connect on <a href="https://linkedin.com/in/anurag-yadav-ai">LinkedIn</a>.</p>
