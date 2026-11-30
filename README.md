@@ -30,7 +30,7 @@
 | [**Medical Research Agent**](https://github.com/Anurag-YadavIIH/medical-research-agent) | Multi-agent assistant that searches PubMed, grades evidence and writes referenced summaries, with checks against made-up citations. | LangGraph, FastAPI, PostgreSQL, Redis |
 | [**AI Resume Tailor**](https://github.com/Anurag-YadavIIH/ai-resume-tailor) | Tailors a resume to a job description with match scoring and PDF export. [Live demo](https://ai-resume-tailor-rho.vercel.app) | Java, Spring Boot, React, PostgreSQL |
 | [**Agentic Job Copilot**](https://github.com/Anurag-YadavIIH/agentic-job-copilot) | Multi-agent assistant for the job application workflow, with a human approval step. | LangGraph, FastAPI, React, TypeScript |
-| [**Retina AI Detection**](https://github.com/Anurag-YadavIIH/retina-ai-detection) | Diabetic retinopathy grading from fundus images with Grad-CAM heatmaps. [Live demo](https://retina-ai-detection.onrender.com) | PyTorch, ResNet18, Flask |
+| [**Retina AI Detection**](https://github.com/Anurag-YadavIIH/retina-ai-detection) | Grades diabetic retinopathy from a fundus photo (quadratic kappa 0.887 on 392 held-out patients) and marks hard exudates (Dice 0.68). [Live demo](https://retina-ai-detection.vercel.app) | PyTorch, ResNet18, Flask |
 
 ---
 
